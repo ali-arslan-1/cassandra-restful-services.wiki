@@ -26,19 +26,20 @@ Creates a table in specified keyspace
 
 
 ### JSON request body for POST requests:
+
 **/keyspaces**
 
-`{`
-  `“keyspaceInfo”: {`
-`"options": [`
-    `{`
-      `"key": "replication_factor",`
-      `"value": 3`
-    `}`
-  `],`
+ `{`
+   `“keyspaceInfo”: {`
+ `"options": [`
+     `{`
+       `"key": "replication_factor",`
+       `"value": 3`
+     `}`
+   `],`
   `"strategy": "SimpleStrategy",`
   `"name": "SomeName"`
-`}`
+ `}`
 `OR`
 `{`
   `"options": [`
@@ -58,6 +59,8 @@ Creates a table in specified keyspace
  `}`
 `}`
 `}`
+
+***
 
 `**/keyspaces/[keyspace_name]/tables**`
 
@@ -82,6 +85,8 @@ Creates a table in specified keyspace
 `}`
 
 
+***
+
 `**/keyspaces/[keyspace_name]/tables/[table_name]/columns**`
 
 `{`
@@ -93,6 +98,8 @@ Creates a table in specified keyspace
 
 
 
+
+***
 
 `**/keyspaces/[keyspace_name]/tables /[table_name]/records**`
 
@@ -123,8 +130,7 @@ Creates a table in specified keyspace
   `}`
 `}`
 
-
-
+***
 
 
 `**/connections**`
@@ -140,6 +146,8 @@ Creates a table in specified keyspace
   `}`
 `}`
 
+
+***
 
 ### GET Method Requests
 
@@ -169,6 +177,8 @@ Creates a table in specified keyspace
 `-executes the query and return result`
 
 
+***
+
 ### DELETE Method Requests
 
 
@@ -187,6 +197,8 @@ Creates a table in specified keyspace
 `/connections`
 `-Delete specified connection`
 
+***
+
 ### JSON request body for Delete requests:
 `/connections`
 
@@ -198,6 +210,8 @@ Creates a table in specified keyspace
 `}`
 
 
+
+***
 
 
 ### Response Message Format for all requests
@@ -211,6 +225,8 @@ Creates a table in specified keyspace
    `"errorCode":-1`
 `}`
 
+
+***
 
 
 ### installation guide:
