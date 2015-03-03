@@ -234,13 +234,13 @@ Creates a table in specified keyspace
 install node:
 
 step 1:
-- nodejs.org
+* nodejs.org
 or
-- `brew install node`
+*`brew install node`
 
 step 2:
 
--open terminal
--goto root dir of application
--run command `npm install`
--run command `node bin/www`
+* open terminal
+* goto root dir of application
+* run command `npm install`
+* run command `node bin/www`
