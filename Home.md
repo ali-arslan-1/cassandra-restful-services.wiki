@@ -28,74 +28,76 @@ Creates a table in specified keyspace
 ### JSON request body for POST requests:
 
 **/keyspaces**
+```json
+ {
+   "keyspaceInfo": {
+   "options": [
+     {
+       "key": "replication_factor",
+       "value": 3
+     }
+   ],
+  "strategy": "SimpleStrategy",
+  "name": "SomeName"
+ }
+OR
+{
+  "options": [
+    {
+      "key": "dc1",
+      "value": 3
+    },
+   {
+      "key": "dc2",
+      "value": 2
+    }
+   ….
 
- `{`
-   `“keyspaceInfo”: {`
- `"options": [`
-     `{`
-       `"key": "replication_factor",`
-       `"value": 3`
-     `}`
-   `],`
-  `"strategy": "SimpleStrategy",`
-  `"name": "SomeName"`
- `}`
-`OR`
-`{`
-  `"options": [`
-    `{`
-      `"key": "dc1",`
-      `"value": 3`
-    `},`
-   `{`
-      `"key": "dc2",`
-      `"value": 2`
-    `}`
-   `….`
-
-  `],`
-  `"strategy": "NetworkTopologyStrategy",`
-  `"name": "SomeName"`
- `}`
-`}`
-`}`
+  ],
+  "strategy": "NetworkTopologyStrategy",
+  "name": "SomeName"
+ }
+}
+}
 
 ***
 
-`**/keyspaces/[keyspace_name]/tables**`
+**/keyspaces/[keyspace_name]/tables**
 
-`{`
-  `"tableInfo":{`
-  `"name": "myTable2",`
-  `"columns": [`
-    `{`
-      `"name": "id",`
-      `"dataType": "uuid"`
-    `},`
-    `{`
-      `"name": "dob",`
-      `"dataType": "text"`
-    `}`
-  `],`
-  `"primarykeys": [`
-    `"id", "dob"`
-  `],`
-  `"clusteringColumns": []`
-`}`
-`}`
+{
+  "tableInfo":{
+  "name": "myTable2",
+  "columns": [
+    {
+      "name": "id",
+      "dataType": "uuid"
+    },
+    {
+      "name": "dob",
+      "dataType": "text"
+    }
+  ],
+  "primarykeys": [
+    "id", "dob"
+  ],
+  "clusteringColumns": []
+}
+}
 
+```
 
 ***
 
 `**/keyspaces/[keyspace_name]/tables/[table_name]/columns**`
 
-`{`
-  `"columnInfo": {`
-    `"name": "someName",`
-    `"type": "text"`
-  `}`
-`}`
-
+```json
+{
+  "columnInfo": {
+    "name": "someName",
+    "type": "text"
+  }
+}
+```
 
 
 
@@ -103,49 +105,49 @@ Creates a table in specified keyspace
 
 `**/keyspaces/[keyspace_name]/tables /[table_name]/records**`
 
-
-`{`
-  `"recordInfo": {`
-    `"columns": [`
-      `{`
-        `"name": "email",`
-        `"value": "’dummy@dummy.com’",`
-        `“type”:”text”`
-      `},`
-      `{`
-        `"name": "first_name",`
-        `"value": "’Ali’",`
-       `“type”:”text”`
-      `},`
-      `{`
-        `"name": "top_scores",`
-        `"value": [`
-          `"12",`
-          `"43",`
-          `"54"`
-        `],`
-       `“type”:”set<int>”`
-      `}`
-    `]`
-  `}`
-`}`
-
+```json
+{
+  "recordInfo": {
+    "columns": [
+      {
+        "name": "email",
+        "value": "’dummy@dummy.com’",
+        "type":"text"
+      },
+      {
+        "name": "first_name",
+        "value": "’Ali’",
+       "type":"text"
+      },
+      {
+        "name": "top_scores",
+        "value": [
+          "12",
+          "43",
+          "54"
+        ],
+       "type":"set<int>"
+      }
+    ]
+  }
+}
+```
 ***
 
 
 `**/connections**`
 
-
-`{`
-  `"connectionInfo": {`
-    `"name" : "connName",`
-    `"hosts": [`
-      `"127.0.0.1"`
-    `],`
-   `“port”:9042`
-  `}`
-`}`
-
+```json
+{
+  "connectionInfo": {
+    "name" : "connName",
+    "hosts": [
+      "127.0.0.1"
+    ],
+   "port":9042
+  }
+}
+```
 
 ***
 
@@ -173,7 +175,7 @@ Creates a table in specified keyspace
 `/connections`
 `-Retrieve all connections`
 
-`/execute?statement=”some query”`
+`/execute?statement="some query"`
 `-executes the query and return result`
 
 
@@ -202,30 +204,31 @@ Creates a table in specified keyspace
 ### JSON request body for Delete requests:
 `/connections`
 
+```json
 
-`{`
-  `"connectionInfo": {`
-    `"name" : "connName",`
-  `}`
-`}`
+{
+  "connectionInfo": {
+    "name" : "connName",
+  }
+}
 
-
+```
 
 ***
 
 
 ### Response Message Format for all requests
 
+```json
+{  
+   "success":false,
+   "data":[  
+         ],
+   "message":"",
+   "errorCode":-1
+}
 
-`{  `
-   `"success":false,`
-   `"data":[  `
-         `],`
-   `"message":"",`
-   `"errorCode":-1`
-`}`
-
-
+```
 ***
 
 
