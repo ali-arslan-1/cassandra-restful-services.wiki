@@ -3,7 +3,7 @@ Welcome to the cassandra-restful-services wiki!
 # **REST API Specifications** #
 
 
-## POST Method Requests: ##
+## POST Method Requests:
 
 
 
