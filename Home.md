@@ -141,8 +141,7 @@ Creates a table in specified keyspace
 `}`
 
 
-
-`## GET Method Requests ##`
+### GET Method Requests
 
 `/keyspaces`
 `-Retrieve all keyspaces`
