@@ -3,7 +3,7 @@ Welcome to the cassandra-restful-services wiki!
 # **REST API Specifications** #
 
 
-## POST Method Requests:
+### POST Method Requests:
 
 
 
@@ -25,7 +25,7 @@ Creates a table in specified keyspace
 -add new connection
 
 
-### ## -JSON request body for POST requests: ## ###
+### JSON request body for POST requests:
 **/keyspaces**
 
 `{`
@@ -170,7 +170,7 @@ Creates a table in specified keyspace
 `-executes the query and return result`
 
 
-`## DELETE Method Requests ##`
+### DELETE Method Requests
 
 
 `/keyspaces/[keyspace_name]`
@@ -180,13 +180,15 @@ Creates a table in specified keyspace
 `/keyspaces/[keyspace_name]/tables/[table_name]`
 `-Drop table in specified keyspace`
 
+
 `/keyspaces/[keyspace_name]/tables/[table_name]/columns/[column_name]`
 `-Drop columns in specified table and keyspace.`
+
 
 `/connections`
 `-Delete specified connection`
 
-  `### JSON request body for Delete requests: ###`
+### JSON request body for Delete requests:
 `/connections`
 
 
@@ -199,7 +201,7 @@ Creates a table in specified keyspace
 
 
 
-`## Response Message Format for all requests##`
+### Response Message Format for all requests
 
 
 `{  `
@@ -212,16 +214,16 @@ Creates a table in specified keyspace
 
 
 
-## installation guide: ##
+### installation guide:
 
 install node:
 
-### step 1: ###
+step 1:
 - nodejs.org
 or
 - brew install node
 
-### step 2: ###
+step 2:
 
 -open terminal
 -goto root dir of application
