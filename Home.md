@@ -236,7 +236,7 @@ install node:
 step 1:
 * nodejs.org
 or
-*`brew install node`
+* `brew install node`
 
 step 2:
 
