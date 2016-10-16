@@ -1,7 +1,7 @@
 Welcome to the cassandra-restful-services wiki!
 
 
-# installation guide: #
+# Installation guide: #
 
 install node:
 
