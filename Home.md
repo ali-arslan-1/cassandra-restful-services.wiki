@@ -3,9 +3,9 @@ Welcome to the cassandra-restful-services wiki!
 
 # Installation guide: #
 
-install node:
-
 ### step 1: ###
+install node from:
+
 - nodejs.org
 or
 - brew install node
